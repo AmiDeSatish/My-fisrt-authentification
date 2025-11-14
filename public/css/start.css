@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,800');
+
+.html,body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+
+  background: linear-gradient(to right,rgb(99, 56, 88),rgb(244, 24, 189));
+  font-family: "Montserrat";
+  font-weight: 800;
+}
+
+#container{
+  display: grid;
+  grid-template-rows: 170px 230px 120px;
+
+  height: 650px;
+  aspect-ratio: 4/5; /* largeur/hauteur */
+}
+
+#head{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+
+  background-color: white;
+}
+
+#head-btn{
+  display: flex;
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+#head-btn button{
+  width: 160px;
+  height: 60px;
+  margin: 5px;
+
+  border : none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.choice{
+  background: linear-gradient(to right,rgb(156, 53, 130),rgb(244, 24, 189));
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+.nochoice{
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  border: 1px solid #a39f9f !important;
+  background: white;
+}
+
+#completion{
+  display: grid;
+  grid-template-rows: 100px 100px 30px;
+  height: 100%;
+  width: 100%;
+  background-color: white;
+}
+
+#completion * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Pour inclure padding/border dans la taille totale */
+}
+
+#completion div{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width : 100%;
+}
+#completion input{
+  height: 60px;
+  width: 80%;
+  padding-left: 10px;
+
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 1px 1px 1px 1px rgba(0, 0, 0, 0.2);
+
+  font-size: 16px;
+  font-family: "Montserrat";
+}
+#completion p{
+  justify-self: start;
+  margin-left: 10%;
+  margin-bottom: 8px;
+  font-size: 14px; /* Taille de police fixe */
+  font-weight: 400;
+  color: rgb(206, 95, 95);
+}
+
+#decision{
+  display : grid;
+  text-align: center;
+  grid-template-rows: 60px 60px;
+  height: 100%;
+  width: 100%;
+
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+
+  background-color: white;
+}
+
+#decision div{
+  display: flex;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+
+.btn-decision{
+  height: 60px;
+  width: 80%;
+  background: linear-gradient(to right,rgb(156, 53, 130),rgb(244, 24, 189));  
+  border-radius: 10px;
+
+  border:none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#decision p{
+  font-size: 14px;
+  font-weight: 400;
+  color: rgb(206, 95, 95);
+}

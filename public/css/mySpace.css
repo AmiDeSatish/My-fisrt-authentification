@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,800');
+
+* {
+  box-sizing: border-box; 
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background: linear-gradient(to bottom, #e66465, #9198e5);
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;  
+}
+
+.container{
+  display : grid;
+  grid-template-rows: 1fr 1fr;
+  height: 550px;
+  aspect-ratio: 4/5;
+}
+
+.upper-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%; /* prend 100% de container */
+  overflow: hidden;
+
+  gap : 20px;
+  padding-top: 40px;
+
+  background-color: white;
+  border: none;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  
+}
+
+.username{
+  font-size: 20px;
+  font-family: Montserrat;
+  font-weight: 800;
+}
+
+.profil-picture {
+  object-fit: cover;
+  height: 70%;          /* prend 70% du parent flex (photo-container) */
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  max-height: 100%;
+}
+
+
+.bottom-container{
+  display: flex;
+  flex-direction: column;
+  
+  align-items: center;
+  height : 100%;
+
+  padding-top: 30px;
+  gap: 40px;
+
+  background-color: white;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.description{
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 400;
+
+  padding: 0 40px;
+}
+.update-btn{
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 800;
+  color: white;
+  background: linear-gradient(90deg,#e66465, #9198e5);
+  border : none;
+  border-radius : 30px;
+
+  padding: 12px 28px;
+  
+  cursor : pointer;
+  transition: box-shadow 0.5s;
+}
+
+.update-btn:hover{
+  box-shadow: 1px 8px 8px rgba(0, 0, 0, 0.4);
+}
